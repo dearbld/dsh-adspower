@@ -1,0 +1,43 @@
+{
+  "name": "dsh-adspower",
+  "version": "0.3.0",
+  "description": "AdsPower Local API tool face for DSH — profile lifecycle, CDP-attach page automation, bounded read-only observation, optional strict bound mode",
+  "main": "index.cjs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dearbld/dsh-adspower.git"
+  },
+  "keywords": [
+    "dsh",
+    "cordis",
+    "plugin",
+    "adspower",
+    "browser-automation",
+    "cdp",
+    "playwright",
+    "anti-detect-browser"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.cjs",
+    "restricted-page-tools.cjs",
+    "target-meta.cjs",
+    "local-api-contracts.cjs",
+    "page-wait.cjs",
+    "m1-runtime.cjs",
+    "m1-coordination.cjs",
+    "bound-page-tools.cjs",
+    "m2-materials.cjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "playwright-core": ">=1.63.0 <2"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.1.0"
+  }
+}
