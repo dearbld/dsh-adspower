@@ -58,6 +58,18 @@ Or add to your profile's `package.json` dependencies:
 
 The `package.json` form resolves the version from the npm registry, so it also only works after publication.
 
+### Manual mount required
+
+This package declares no `dsh.bundle.patch`, so installing it adds a plain dependency and does not activate the plugin by itself. Mount it in that profile's own patch layer, `~/.dsh/profiles/<profile>/cordis.patch.yml`:
+
+```yaml
+- insert:
+    - id: dsh-adspower
+      name: dsh-adspower
+```
+
+The plugin registers under the name `dsh-adspower` and injects `tools` and `credentials`. Restart the profile after mounting.
+
 ## Configuration
 
 Plugin config (all optional):
